@@ -1,0 +1,5 @@
+com\library\LoanRecordTest.class
+com\library\DatabaseConnectionIntegrationTest.class
+com\library\LibraryManagerIntegrationTest.class
+com\library\FineCalculationTest.class
+com\library\BookTest.class
